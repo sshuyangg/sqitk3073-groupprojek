@@ -9,6 +9,7 @@ pip install -r requirements.txt
 
 ## Run in this order
 ```
+python fetch_data.py
 python data_cleaning.py
 python make_company_data.py
 python database_sqlite.py
