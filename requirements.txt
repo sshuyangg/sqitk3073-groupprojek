@@ -1,5 +1,6 @@
 #pip install
 pandas
+numpy
 dash
 plotly
 scikit-learn
